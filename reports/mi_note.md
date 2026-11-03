@@ -1,27 +1,27 @@
-# Conduct risk MI note: July 2026
+# Conduct risk MI note: August 2026
 
-Prepared 6 October 2026. Covers 7,857 published ombudsman decisions dated June 2026 to September 2026, plus FCA complaints returns to 2025H2.
+Prepared 3 November 2026. Covers 10,517 published ombudsman decisions dated June 2026 to September 2026, plus FCA complaints returns to 2025H2.
 
-The ombudsman publishes decisions several weeks after issuing them, so August (1,540 decisions, published to 18 August) and September (1 decision, published to 15 September) are incomplete. They count in the totals but not in month-on-month comparisons.
+The ombudsman publishes decisions several weeks after issuing them, so September (1,647 decisions, published to 25 September) is incomplete. They count in the totals but not in month-on-month comparisons.
 
 ## Headlines
 
 The ombudsman upheld 24% of complaints across the period.
-The fastest-growing themes in July were Account closure, blocks and restrictions (95 decisions, +11 on the previous month); Credit file and data errors (34 decisions, +2 on the previous month).
+The fastest-growing themes in August were Unsuitable advice or mis-sold product (64 decisions, +27 on the previous month); Delays and poor service (92 decisions, +16 on the previous month); Financial difficulty, arrears and vulnerability (106 decisions, +12 on the previous month).
 18 firms are red on the watchlist and a further 35 amber (a firm counts once, at its worst signal).
-The ombudsman-decision early-warning test did not run. It needs 6 complete months of history before the month tested, and this data has 1 before July 2026. The watchlist therefore rests on the FCA returns alone.
+The ombudsman-decision early-warning test did not run. It needs 6 complete months of history before the month tested, and this data has 2 before August 2026. The watchlist therefore rests on the FCA returns alone.
 
 ## Consumer Duty outcomes
 
 | Outcome | Decisions | Upheld |
 |---|---|---|
-| Not mapped | 3,319 | 25% |
-| Consumer support | 2,901 | 20% |
-| Price and value | 834 | 32% |
-| Products and services | 698 | 20% |
-| Consumer understanding | 105 | 38% |
+| Not mapped | 4,518 | 25% |
+| Consumer support | 3,784 | 20% |
+| Price and value | 1,128 | 33% |
+| Products and services | 947 | 21% |
+| Consumer understanding | 140 | 34% |
 
-42% of decisions don't match a theme rule yet. reports/theme_discovery.md lists the recurring language in them, as candidates for new rules.
+43% of decisions don't match a theme rule yet. reports/theme_discovery.md lists the recurring language in them, as candidates for new rules.
 
 ## FCA complaints returns
 
@@ -48,8 +48,8 @@ The 10 strongest of 18 red signals. The dashboard has the full list.
 
 ## Triage model
 
-Reviewing the top 10% of complaints by predicted uphold likelihood would find upheld cases at 43%, against a base rate of 25%. That's 1.7 times better than reviewing at random.
-This is a first read from 1,930 test decisions over a few weeks, not a validated model. See the model card.
+Reviewing the top 10% of complaints by predicted uphold likelihood would find upheld cases at 48%, against a base rate of 25%. That's 1.9 times better than reviewing at random.
+This is a first read from 2,506 test decisions over a few weeks, not a validated model. See the model card.
 
 ## So what
 

@@ -1,6 +1,6 @@
 # Data quality report
 
-Generated 6 October 2026 from the data in this run.
+Generated 3 November 2026 from the data in this run.
 
 ## FCA firm-level complaints returns
 
@@ -34,7 +34,7 @@ Blanked percentages: 2022H1 pct closed within 3d (1); 2022H2 pct upheld (1); 202
 
 ## Financial Ombudsman Service decisions
 
-7,857 published decisions dated 2026-06-01 to 2026-09-15, from the listing pages (full decision PDFs: 0.0% of rows).
+10,517 published decisions dated 2026-06-01 to 2026-09-25, from the listing pages (full decision PDFs: 0.0% of rows).
 
 | Check | Result | Status |
 |---|---|---|
@@ -42,46 +42,46 @@ Blanked percentages: 2022H1 pct closed within 3d (1); 2022H2 pct upheld (1); 202
 | Missing decision date | 0 | Pass |
 | Missing firm | 0 | Pass |
 | Outcome not 'Upheld' or 'Not upheld' | 0 | Pass |
-| Summary without a 'The complaint' heading | 16 | Pass |
-| Model text under 10 characters | 7 | Pass |
+| Summary without a 'The complaint' heading | 34 | Pass |
+| Model text under 10 characters | 13 | Pass |
 | Raw complaint text containing outcome language | 0.8% | Information |
 | Model text containing outcome language (leakage guard) | 0.0% | Pass |
-| Decisions tagged to a theme | 57.8% | Check |
-| Decisions against a firm also in the FCA data | 79.5% | Information |
+| Decisions tagged to a theme | 57.0% | Check |
+| Decisions against a firm also in the FCA data | 79.3% | Information |
 | PDF outcome agrees with listing | not run (no PDFs fetched) | Information |
 
-Overall uphold rate: 23.6%.
+Overall uphold rate: 23.9%.
 
 | Month | Decisions |
 |---|---|
 | 2026-06 | 3,452 |
 | 2026-07 | 2,864 |
-| 2026-08 | 1,540 |
-| 2026-09 | 1 |
+| 2026-08 | 2,554 |
+| 2026-09 | 1,647 |
 
 | Sector | Decisions |
 |---|---|
-| Banking and Payments | 3,443 |
-| Consumer Credit | 1,912 |
-| Insurance | 1,831 |
-| Investments | 260 |
-| Mortgages | 230 |
-| Pensions and Annuities | 167 |
-| Funeral Planning Services | 9 |
-| Claims Management | 5 |
+| Banking and Payments | 4,670 |
+| Consumer Credit | 2,484 |
+| Insurance | 2,474 |
+| Investments | 339 |
+| Mortgages | 308 |
+| Pensions and Annuities | 224 |
+| Funeral Planning Services | 10 |
+| Claims Management | 8 |
 
 | Primary theme | Decisions |
 |---|---|
-| other | 3,319 |
-| app_scam | 1,108 |
-| motor_finance | 591 |
-| affordability | 537 |
-| claim_declined | 503 |
-| card_disputes | 447 |
-| financial_difficulty | 280 |
-| account_restrictions | 246 |
-| premiums_charges | 243 |
-| service_delay | 233 |
-| advice_suitability | 161 |
-| communication | 105 |
-| credit_reporting | 84 |
+| other | 4,518 |
+| app_scam | 1,464 |
+| motor_finance | 807 |
+| affordability | 729 |
+| claim_declined | 652 |
+| card_disputes | 532 |
+| financial_difficulty | 385 |
+| premiums_charges | 321 |
+| service_delay | 316 |
+| account_restrictions | 313 |
+| advice_suitability | 218 |
+| communication | 140 |
+| credit_reporting | 122 |
