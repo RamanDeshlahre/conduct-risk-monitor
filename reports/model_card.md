@@ -6,10 +6,10 @@ can review the riskiest cases first. It supports human judgement and is not an a
 
 ## Data
 Financial Ombudsman Service published final decisions.
-Decisions dated: train 2026-06-01 to 2026-07-31 (6,311 decisions), validation 2026-08-01 to 2026-08-19 (1,686),
-test 2026-08-20 to 2026-09-25 (2,506).
+Decisions dated: train 2026-06-01 to 2026-08-27 (8,728 decisions), validation 2026-08-28 to 2026-09-18 (2,230),
+test 2026-09-19 to 2026-10-20 (3,578).
 
-The split is by time (by decision date: oldest 60% train, next 15% validation, newest 25% test, because the decisions span only 4 calendar months and the month-based split needs 12), so every test decision post-dates everything the model learned from.
+The split is by time (by decision date: oldest 60% train, next 15% validation, newest 25% test, because the decisions span only 5 calendar months and the month-based split needs 12), so every test decision post-dates everything the model learned from.
 
 **Short history.** These results come from a few weeks of decisions, so they are a first read, not a validated model: the test window is short, seasonal and policy effects are invisible, and the firm rates rest on few decisions per firm. Re-run on 12 months or more before relying on it.
 
@@ -24,22 +24,22 @@ already carries firm history, and names would otherwise dominate the explanation
 ## Results on the test set
 | Model | ROC-AUC | PR-AUC | Precision | Recall | F1 | Precision in top 10% |
 |---|---|---|---|---|---|---|
-| baseline_base_rate | 0.5 | 0.2486 | 0.0 | 0.0 | 0.0 | 0.2072 |
-| baseline_firm_sector_theme | 0.6406 | 0.3544 | 0.3127 | 0.6886 | 0.4301 | 0.4223 |
-| text_logistic_regression | 0.6536 | 0.3771 | 0.3404 | 0.6196 | 0.4394 | 0.4821 |
-| text_xgboost | 0.6376 | 0.3705 | 0.3075 | 0.695 | 0.4264 | 0.4422 |
+| baseline_base_rate | 0.5 | 0.2457 | 0.0 | 0.0 | 0.0 | 0.2598 |
+| baseline_firm_sector_theme | 0.5967 | 0.32 | 0.2889 | 0.686 | 0.4066 | 0.3911 |
+| text_logistic_regression | 0.6403 | 0.366 | 0.2967 | 0.7361 | 0.4229 | 0.4413 |
+| text_xgboost | 0.6288 | 0.3634 | 0.2989 | 0.7099 | 0.4206 | 0.4246 |
 
-Best model: **text_logistic_regression**. The base uphold rate in the test period is 24.9%.
-Reviewing the top 10% of scored cases finds upheld complaints at 48.2%,
-which is 1.9 times the base rate. The firm, sector and theme baseline reaches 0.3544 PR-AUC,
-so the text adds +0.023.
+Best model: **text_logistic_regression**. The base uphold rate in the test period is 24.6%.
+Reviewing the top 10% of scored cases finds upheld complaints at 44.1%,
+which is 1.8 times the base rate. The firm, sector and theme baseline reaches 0.32 PR-AUC,
+so the text adds +0.046.
 
 ## What drives the score
 From the text logistic regression's coefficients (the most readable of the models, even when another scores higher).
 
-Terms that raise it: car, property, quality, information, isa, supplied, general insurance, loss, alphera, car supplied, incorrect information, caused, service, complains service, complains provided.
+Terms that raise it: car, isa, lost falling, resulting, service, handled, quality, loans, property, requested, scam director, declined reimburse, caravan, information, deal.
 
-Terms that lower it: unfairly, decision, says, complains insurance, says lost, life, disclose, money says, essence, protect, unfairly unreasonably, commission, complaint essence, amended, medical insurance.
+Terms that lower it: says, unfairly, decision, complains insurance, says lost, life, commission, disclose, accident, checks, complains failed, says didn, misled, entered, treated.
 
 ## Limitations
 Published decisions are cases that reached a final ombudsman decision, so they over-represent disputed
